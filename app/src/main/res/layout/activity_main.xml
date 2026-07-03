@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Had l-TextView taytbeddel l-text dyalo f les clics simple u long -->
+    <TextView
+        android:id="@+id/tv_long_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_message"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp"
+        android:textAlignment="center"/>
+
+    <!-- L-Button l-awal dyal l-clics -->
+    <Button
+        android:id="@+id/btn_click"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_action_text"
+        android:layout_marginBottom="16dp" />
+
+    <!-- L-Button t-tani dyal navigation l second_activity -->
+    <Button
+        android:id="@+id/btn_next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Go to Last Screen" />
+</LinearLayout>

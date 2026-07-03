@@ -1,0 +1,15 @@
+<resources>
+    <!-- Les chaînes de caractères d'origine du Prof -->
+    <string name="appName">Account</string>
+    <string name="account">Account information</string>
+    <string name="username">Username :</string>
+    <string name="password">Password :</string>
+    <string name="signin">Sign in</string>
+    <string name="fillin">Kindly complete all the required fields</string>
+
+    <!-- Les chaînes de caractères pour notre projet Internationalisation & Navigation -->
+    <string name="welcome_message">Welcome! Try to click the button.</string>
+    <string name="btn_action_text">Click Me</string>
+    <string name="text_short_click">You performed a short click!</string>
+    <string name="text_long_click">Wow, that was a long click!</string>
+</resources>

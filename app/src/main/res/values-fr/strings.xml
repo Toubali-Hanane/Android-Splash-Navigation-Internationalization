@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Les chaînes de caractères d'origine du Prof en Français -->
+    <string name="appName">Compte</string>
+    <string name="account">Les informations du compte</string>
+    <string name="username">Nom d\'utilisateur :</string>
+    <string name="password">Mot de passe :</string>
+    <string name="signin">S\'identifier</string>
+    <string name="fillin">Veuillez remplir tous les champs obligatoires</string>
+
+    <!-- Les chaînes de caractères pour notre projet en Français -->
+    <string name="welcome_message">Bienvenue ! Essayez de cliquer sur le bouton.</string>
+    <string name="btn_action_text">Cliquez ici</string>
+    <string name="text_short_click">Vous avez fait un clic court !</string>
+    <string name="text_long_click">Wow, c\'était un clic long !</string>
+</resources>
